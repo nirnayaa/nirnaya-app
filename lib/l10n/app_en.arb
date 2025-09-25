@@ -1,0 +1,41 @@
+{
+  "appTitle": "Nirnaya App",
+  "@appTitle": {
+    "description": "Title for the application"
+  },
+  "homeTitle": "Flutter Demo Home Page",
+  "@homeTitle": {
+    "description": "Title for the home page"
+  },
+  "counterText": "You have pushed the button this many times:",
+  "@counterText": {
+    "description": "Text explaining the counter functionality"
+  },
+  "increment": "Increment",
+  "@increment": {
+    "description": "Tooltip for increment button"
+  },
+  "hello": "Hello",
+  "@hello": {
+    "description": "Simple greeting"
+  },
+  "welcome": "Welcome to {appName}",
+  "@welcome": {
+    "description": "Welcome message with app name",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "example": "Nirnaya"
+      }
+    }
+  },
+  "counterValue": "Counter: {count}",
+  "@counterValue": {
+    "description": "Display current counter value",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

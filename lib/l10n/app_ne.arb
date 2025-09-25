@@ -1,0 +1,41 @@
+{
+  "appTitle": "निर्णय एप",
+  "@appTitle": {
+    "description": "Title for the application"
+  },
+  "homeTitle": "फ्लटर डेमो होम पेज",
+  "@homeTitle": {
+    "description": "Title for the home page"
+  },
+  "counterText": "तपाईंले यो बटन यति पटक थिच्नुभएको छ:",
+  "@counterText": {
+    "description": "Text explaining the counter functionality"
+  },
+  "increment": "बढाउने",
+  "@increment": {
+    "description": "Tooltip for increment button"
+  },
+  "hello": "नमस्कार",
+  "@hello": {
+    "description": "Simple greeting"
+  },
+  "welcome": "{appName} मा स्वागत छ",
+  "@welcome": {
+    "description": "Welcome message with app name",
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "example": "निर्णय"
+      }
+    }
+  },
+  "counterValue": "गणना: {count}",
+  "@counterValue": {
+    "description": "Display current counter value",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}
