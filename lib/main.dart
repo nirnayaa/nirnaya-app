@@ -34,17 +34,11 @@ class _MyAppState extends State<MyApp> {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      supportedLocales: const [
-        Locale('en'),
-        Locale('ne'),
-      ],
+      supportedLocales: const [Locale('en'), Locale('ne')],
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: MyHomePage(
-        onLocaleChange: _setLocale,
-        currentLocale: _locale,
-      ),
+      home: MyHomePage(onLocaleChange: _setLocale, currentLocale: _locale),
     );
   }
 }
